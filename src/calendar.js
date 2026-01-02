@@ -1,6 +1,12 @@
+import { injectCSS } from "./injectCss.js";
+import cssText from "./calendarCss.js";
 import { initTooltip, showTooltip, hideTooltip } from "./tooltip.js";
 
 export function createCalendar(container, config = {}) {
+    if (config.autoInjectCSS) {
+        injectCSS(cssText);
+    }
+
     initTooltip();
 
     const year = config.year || new Date().getFullYear();

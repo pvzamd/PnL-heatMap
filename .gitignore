@@ -27,3 +27,8 @@ Thumbs.db
 # Logs
 *.log
 logs
+
+# Backups
+*.bak
+*.local
+*.prod

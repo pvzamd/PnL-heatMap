@@ -28,7 +28,8 @@ export default {
     resolve(),
     commonjs(),
     postcss({
-      extract: true,      // ⬅️ generates separate CSS file
+      // extract: true,
+      inject: false,
       minimize: true
     })
   ]
