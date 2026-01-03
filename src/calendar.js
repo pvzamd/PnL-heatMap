@@ -3,7 +3,7 @@ import cssText from "./calendarCss.js";
 import { initTooltip, showTooltip, hideTooltip } from "./tooltip.js";
 
 export function createCalendar(container, config = {}) {
-    if (config.autoInjectCSS) {
+    if (config.autoInjectCSS !== false) {
         injectCSS(cssText);
     }
 
@@ -85,13 +85,13 @@ export function createCalendar(container, config = {}) {
                 });
             });
 
-            cell.addEventListener("mousemove", (e) => {
-                showTooltip({
-                    x: e.clientX,
-                    y: e.clientY,
-                    content: tooltipEl?.innerHTML
-                });
-            });
+            // cell.addEventListener("mousemove", (e) => {
+            //     showTooltip({
+            //         x: e.clientX,
+            //         y: e.clientY,
+            //         content: tooltipEl?.innerHTML
+            //     });
+            // });
 
             cell.addEventListener("mouseleave", hideTooltip);
 

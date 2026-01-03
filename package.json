@@ -1,16 +1,39 @@
 {
   "name": "pnl-heatmap",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "1.0.3",
+  "description": "Profit & Loss calendar heatmap",
   "type": "module",
-  "scripts": {
-    "build": "rollup -c",
-    "test": "echo \"Error: no test specified\" && exit 1"
+
+  "main": "dist/PnL-heatMap.umd.js",
+  "module": "dist/PnL-heatMap.esm.js",
+
+  "exports": {
+    ".": {
+      "import": "./dist/PnL-heatMap.esm.js",
+      "require": "./dist/PnL-heatMap.umd.js"
+    }
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+
+  "files": [
+    "dist"
+  ],
+
+  "scripts": {
+    "build": "rollup -c"
+  },
+
+  "keywords": [
+    "heatmap",
+    "calendar",
+    "pnl",
+    "profit",
+    "loss",
+    "visualization"
+  ],
+
+  "author": "Your Name",
+  "license": "MIT",
+
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.0.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
